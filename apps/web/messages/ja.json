@@ -1,0 +1,371 @@
+{
+  "metadata": {
+    "title": "%ORG_NAME% | %ORG_TAGLINE%",
+    "description": "%ORG_NAME%を支援する。キャンペーン、寄付の使い道、参加方法をご覧ください。"
+  },
+  "seo": {
+    "campaigns": {
+      "title": "キャンペーン",
+      "description": "%ORG_NAME%が資金を募っているキャンペーンを見て、応援したいものに寄付できます。"
+    },
+    "whyGive": {
+      "title": "寄付について",
+      "description": "%ORG_NAME%への寄付の流れ：キャンペーンを選び、進み具合を確認し、1回または毎月寄付できます。"
+    },
+    "about": {
+      "title": "私たちについて",
+      "description": "%ORG_NAME%とは何か、何をしているか、そして活動の指針となる価値観。"
+    },
+    "volunteer": {
+      "title": "ボランティア",
+      "description": "あなたの時間とスキルを%ORG_NAME%に。どのように協力したいかお聞かせください。"
+    },
+    "transparency": {
+      "title": "透明性",
+      "description": "%ORG_NAME%が受け取った資金の使い道と、活動の最新情報。"
+    }
+  },
+  "common": {
+    "skipToContent": "メインコンテンツへ移動"
+  },
+  "nav": {
+    "home": "ホーム",
+    "campaigns": "キャンペーン",
+    "whyGive": "寄付について",
+    "about": "私たちについて",
+    "volunteer": "ボランティア",
+    "transparency": "透明性",
+    "generalFund": "一般基金",
+    "donate": "寄付する",
+    "homeAria": "%ORG_NAME% ホーム",
+    "mainAria": "メインナビゲーション",
+    "openMenuAria": "メニューを開く"
+  },
+  "home": {
+    "hero": {
+      "headline": "あなたの寄付が私たちの活動を支えます",
+      "description": "キャンペーンを選び、進み具合を確かめて、1回または毎月寄付できます。",
+      "cta": "キャンペーンを見る",
+      "secondaryCta": "寄付の流れ",
+      "trustTransparent": "リアルタイムの寄付総額",
+      "trustSecure": "安全な決済",
+      "trustCancel": "毎月の寄付はいつでも停止可能"
+    },
+    "statsAria": "数字で見る私たちの活動",
+    "impact": {
+      "title": "寄付の行き先",
+      "description": "各キャンペーンには目標額と現在の総額が表示され、寄付が何を前に進めるかが分かります。",
+      "cta": "すべてのキャンペーンを見る"
+    },
+    "howItWorks": {
+      "title": "寄付の流れ",
+      "step1": {
+        "title": "キャンペーンを選ぶ",
+        "description": "各キャンペーンが何に使われ、誰の役に立つのかをご確認ください。"
+      },
+      "step2": {
+        "title": "金額を選ぶ",
+        "description": "1回の寄付または毎月の寄付を選べます。決済はStripeが処理します。"
+      },
+      "step3": {
+        "title": "進み具合を確認する",
+        "description": "寄付が集まるとキャンペーンの総額が更新され、活動の進展に合わせてお知らせを掲載します。"
+      }
+    },
+    "stories": {
+      "title": "あなたの体験をお聞かせください",
+      "subtitle": "私たちの活動が、あなたや身近な方の役に立ちましたか。ぜひお聞かせください。",
+      "cta": "メールで体験を送る",
+      "emailSubject": "私の体験"
+    },
+    "cta": {
+      "title": "力を貸していただけますか",
+      "subtitle": "金額にかかわらず、寄付はキャンペーンを目標に近づけます。",
+      "button": "今すぐ寄付する",
+      "note": "毎月の寄付はいつでも変更・停止できます。"
+    }
+  },
+  "campaigns": {
+    "badge": "キャンペーン",
+    "title": "応援するキャンペーンを選ぶ",
+    "description": "各キャンペーンには目標額とこれまでの寄付総額が表示されます。",
+    "liveTotals": "これまでに{donors}人から${raised}の寄付",
+    "filterAria": "キャンペーンを絞り込む",
+    "filterAll": "すべて",
+    "filterActive": "募集中",
+    "filterFunded": "目標達成",
+    "noResults": "この条件に合うキャンペーンはありません。",
+    "almostThere": "あと少し",
+    "raised": "寄付総額",
+    "backersCount": "支援者{count}人",
+    "urgency": "あと${amount}",
+    "viewDetails": "詳細を見る",
+    "fundThis": "寄付する"
+  },
+  "projectDetail": {
+    "notFound": "キャンペーンが見つかりません",
+    "breadcrumbHome": "ホーム",
+    "breadcrumbCampaigns": "キャンペーン",
+    "backToAll": "すべてのキャンペーンに戻る",
+    "coverLabel": "{name}：{tagline}",
+    "fullyFundedBadge": "目標達成",
+    "toGo": "あと${amount}で達成",
+    "backers": "支援者{count}人",
+    "adoptingOrganizationsTitle": "協力団体",
+    "whatItDoes": "このキャンペーンの使い道",
+    "whoItHelps": "誰の役に立つか",
+    "impactMetrics": "成果",
+    "fundingTiers": "寄付のレベル",
+    "milestones": "マイルストーン",
+    "milestoneGoal": "目標",
+    "milestoneStatus": {
+      "completed": "完了",
+      "inProgress": "進行中",
+      "pending": "予定"
+    },
+    "raisedOf": "目標${goal}に対する寄付総額",
+    "percentFunded": "{percent}%達成",
+    "backersLine": "支援者{backers}人 · 毎月{monthly}人",
+    "totalsNote": "総額は決済事業者のデータからおよそ1分ごとに更新されます。",
+    "fullyFunded": "このキャンペーンは目標を達成しました。",
+    "fullyFundedThanks": "{count}人の支援者の皆さま、ありがとうございます。",
+    "securePayment": "Stripeによる安全な決済",
+    "viewCode": "ソースコードを見る",
+    "projectActivity": "プロジェクトの動き",
+    "viewOnGithub": "GitHubで見る",
+    "latestCommits": "最近の変更",
+    "resolvedIssues": "解決済みの課題",
+    "noCommits": "表示できる最近の変更はありません。",
+    "noIssues": "表示できる最近の解決済み課題はありません。"
+  },
+  "generalFund": {
+    "badge": "最も柔軟",
+    "catalogBlurb": "どのキャンペーンにするか迷ったら、一般基金へ。最も必要とされるところに使われます。",
+    "cta": "一般基金に寄付する"
+  },
+  "funding": {
+    "giveTo": "{project}に寄付する",
+    "tiersHelp": "レベルを選ぶと{project}への寄付額が設定されます。フォームで任意の金額も入力できます。",
+    "tierSelect": "選択",
+    "tierSelected": "選択中",
+    "alreadyFunded": "すでに{count}人が寄付しています",
+    "selectAmount": "金額を選ぶ",
+    "customAmount": "その他の金額",
+    "minimumAmount": "最低額以上の金額を入力してください。",
+    "frequency": "頻度",
+    "oneTime": "1回",
+    "monthly": "毎月",
+    "monthlyBadge": "継続",
+    "monthlySupporter": "{count}人が毎月寄付しています",
+    "monthlyCancelAnytime": "いつでも停止できます",
+    "yourContribution": "あなたの寄付",
+    "perMonth": "/月",
+    "allGoesDirect": "あなたの寄付は{project}に充てられます。",
+    "submitButton": "寄付する",
+    "processing": "安全な決済画面を開いています…",
+    "checkoutFailed": "決済を開始できませんでした。もう一度お試しください。",
+    "secureNotice": "カード情報はこのサイトではなくStripeに入力されます。",
+    "stripeNotice": "Stripeから領収書がメールで届きます。"
+  },
+  "tax": {
+    "deductible": {
+      "short": "%ORG_NAME%は%TAX_BASIS%です。寄付は法律で認められる範囲で税控除の対象となります。",
+      "full": "%ORG_LEGAL_NAME%は%TAX_BASIS%です（納税者番号 %TAX_ID%）。寄付は法律で認められる範囲で税控除の対象となります。メールで届く領収書を保管してください。"
+    },
+    "fiscallySponsored": {
+      "short": "寄付は私たちの会計スポンサーである%TAX_SPONSOR%が受け取り、法律で認められる範囲で税控除の対象となります。",
+      "full": "%ORG_NAME%は%TAX_SPONSOR%（納税者番号 %TAX_SPONSOR_ID%）の会計スポンサーシップを受けるプロジェクトです。寄付は%TAX_SPONSOR%が私たちに代わって受け取り、法律で認められる範囲で税控除の対象となります。メールで届く領収書を保管してください。"
+    },
+    "notDeductible": {
+      "short": "%ORG_NAME%は%TAX_BASIS%です。ご支援は税控除の対象にはなりません。",
+      "full": "%ORG_LEGAL_NAME%は%TAX_BASIS%であり、免税の慈善団体ではありません。ご支援は慈善寄付としての税控除の対象にはなりません。"
+    },
+    "unset": {
+      "short": "オンライン寄付はまだ受け付けていません。",
+      "full": "オンライン寄付はまだ受け付けていません。後日あらためてご確認いただくか、%ORG_EMAIL%までご連絡ください。"
+    }
+  },
+  "whyGive": {
+    "title": "%ORG_NAME%に寄付する理由",
+    "subtitle": "寄付の行き先はあなたが選び、その成果を確認できます。",
+    "reasons": {
+      "title": "寄付の仕組み",
+      "designated": {
+        "title": "キャンペーンを選べます",
+        "description": "すべての寄付は、選んだキャンペーン（または一般基金）に対して記録されます。"
+      },
+      "visible": {
+        "title": "進み具合を公開しています",
+        "description": "キャンペーンの総額は決済事業者のデータをそのまま各キャンペーンページに表示しています。"
+      },
+      "monthly": {
+        "title": "毎月の寄付は簡単に管理できます",
+        "description": "毎月の寄付の開始・変更・停止は、私たちに連絡しなくてもご自身で行えます。"
+      }
+    },
+    "taxTitle": "税務上の扱い",
+    "cta": {
+      "title": "キャンペーンを探す",
+      "body": "いま資金を募っている取り組みをご覧ください。",
+      "button": "キャンペーンを見る"
+    }
+  },
+  "about": {
+    "title": "%ORG_NAME%について",
+    "values": {
+      "title": "私たちの指針",
+      "community": "地域を第一に",
+      "communityDesc": "支援する方々が必要だと語ることから出発します。",
+      "transparency": "開かれた会計",
+      "transparencyDesc": "集まった資金を示し、その使い道を報告します。",
+      "stewardship": "丁寧な管理",
+      "stewardshipDesc": "すべての寄付を、寄付してくださった方への責任として扱います。"
+    },
+    "cta": {
+      "title": "参加する",
+      "body": "キャンペーンへの寄付でも、時間の提供でも。どちらも力になります。",
+      "give": "寄付する",
+      "volunteer": "ボランティアをする"
+    }
+  },
+  "transparency": {
+    "badge": "透明性",
+    "title": "受け取った資金の使い道",
+    "subtitle": "%ORG_NAME%は、集めた資金とその資金で行う活動について公開して報告します。",
+    "howFundsUsed": "資金の使い道",
+    "fundsDescription": "受け取った資金の配分は次のとおりです。",
+    "allocationPending": "配分の内訳はまだ公開していません。詳細をご希望の方はご連絡ください。",
+    "openSourceTitle": "活動を公開しています",
+    "openSourceNote": "活動を支えるコードを公開しており、誰でも確認、再利用、改善への協力ができます。",
+    "viewGithub": "GitHubで見る",
+    "updatesTitle": "お知らせ",
+    "updatesSubtitle": "キャンペーンと活動に関する新しい順のお知らせ。",
+    "legalTitle": "法的・税務上の位置づけ",
+    "questionsTitle": "ご質問はありますか",
+    "questionsBody": "不明な点があればお尋ねください。お答えします。",
+    "give": "寄付する",
+    "contact": "お問い合わせ"
+  },
+  "thankYou": {
+    "metaTitle": "ありがとうございます",
+    "metaDescription": "寄付の確認。",
+    "title": "ありがとうございます",
+    "titleVerified": "ご寄付ありがとうございます",
+    "titleNamed": "{name}さん、ありがとうございます",
+    "subtitle": "<project></project>へのご支援ありがとうございます。",
+    "subtitleVerified": "<project></project>への{amount}のご寄付を受け取りました。",
+    "summaryTitle": "ご寄付の内容",
+    "summaryName": "お名前",
+    "summaryAmount": "金額",
+    "summaryProject": "キャンペーン",
+    "summaryFrequency": "頻度",
+    "summaryDate": "日付",
+    "summaryEmail": "メールアドレス",
+    "frequencyMonthly": "毎月",
+    "frequencyOneTime": "1回",
+    "impact": "あなたの寄付が力になります",
+    "impactRecurring": "毎月のご寄付は、計画を立てられる支えになります。",
+    "impactOneTime": "あなたの寄付がこのキャンペーンを目標に近づけます。",
+    "receipt": "お支払いが完了している場合、Stripeから領収書がメールで届きます。",
+    "receiptTo": "領収書を{email}に送信しました",
+    "manageMonthly": "毎月の寄付を管理する",
+    "share": "キャンペーンに戻る",
+    "explore": "他のキャンペーンを見る",
+    "questions": "ご寄付についてご質問がありますか。",
+    "contact": "お問い合わせ"
+  },
+  "volunteer": {
+    "hero": {
+      "headline": "%ORG_NAME%でボランティアをする",
+      "description": "あなたの時間とスキルは、寄付と同じくらい大切です。どのように協力したいかお聞かせください。"
+    },
+    "benefits": {
+      "heading": "ボランティアの魅力",
+      "subheading": "時間を提供していただくと得られること。",
+      "impact": {
+        "title": "直接役に立てる",
+        "body": "支援している地域で、自分の取り組みの成果を目にできます。"
+      },
+      "skills": {
+        "title": "スキルを活かし、伸ばす",
+        "body": "得意なことを役立てながら、新しいことも学べます。"
+      },
+      "community": {
+        "title": "仲間と出会う",
+        "body": "同じ思いを持つ人たちと一緒に活動できます。"
+      }
+    },
+    "formSection": {
+      "heading": "あなたについて教えてください",
+      "subheading": "フォームにご記入いただくと、担当者からご連絡します。",
+      "emailInstead": "ボランティアをご希望の方は、簡単な自己紹介を添えてメールでご連絡ください。",
+      "emailSubject": "ボランティアを希望します",
+      "privacyNote": "お送りいただいた情報は、ボランティアに関するご連絡にのみ使用します。"
+    },
+    "form": {
+      "title": "ボランティア申し込み",
+      "description": "ご連絡先と、どのように協力したいかだけお知らせください。",
+      "nameLabel": "お名前",
+      "namePlaceholder": "お名前",
+      "emailLabel": "メールアドレス",
+      "emailPlaceholder": "you@example.com",
+      "skillsLabel": "どのように協力したいですか",
+      "skillsHelp": "当てはまるものをすべて選んでください。",
+      "skills": {
+        "engineering": "テクノロジー",
+        "design": "デザイン・メディア",
+        "product": "企画・事務",
+        "writing": "文章作成",
+        "outreach": "広報・イベント",
+        "mentoring": "メンタリング・学習支援",
+        "other": "その他"
+      },
+      "availabilityLabel": "1週間に提供できる時間",
+      "availabilityPlaceholder": "1つ選んでください",
+      "availability": {
+        "lt_2_hrs": "2時間未満",
+        "2_to_5_hrs": "2〜5時間",
+        "5_to_10_hrs": "5〜10時間",
+        "10_plus_hrs": "10時間超"
+      },
+      "profileLabel": "リンク（任意）",
+      "profilePlaceholder": "https://",
+      "profileHelp": "プロフィール、ポートフォリオ、ウェブサイトなどがあれば。",
+      "messageLabel": "その他（任意）",
+      "messagePlaceholder": "関心のあることをお聞かせください",
+      "submit": "送信",
+      "submitting": "送信中…",
+      "success": "ありがとうございます。メッセージを受け取りました。",
+      "error": "問題が発生しました。もう一度お試しください。",
+      "thanksTitle": "ご協力のお申し出ありがとうございます",
+      "thanksBody": "メールでご連絡します。"
+    }
+  },
+  "footer": {
+    "navigation": "サイト内",
+    "legal": "法的情報",
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "cookiePolicy": "クッキーポリシー",
+    "contact": "お問い合わせ",
+    "copyright": "© {year} %ORG_LEGAL_NAME%. All rights reserved."
+  },
+  "legal": {
+    "lastUpdatedLabel": "最終更新：{date}",
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "lastUpdated": "未公開",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME%はまだプライバシーポリシーを公開していません。情報の取り扱いについてのご質問は%ORG_EMAIL%までご連絡ください。</p>"
+    },
+    "terms": {
+      "title": "利用規約",
+      "lastUpdated": "未公開",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME%はまだ利用規約を公開していません。ご質問は%ORG_EMAIL%までご連絡ください。</p>"
+    },
+    "cookiePolicy": {
+      "title": "クッキーポリシー",
+      "lastUpdated": "未公開",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME%はまだクッキーポリシーを公開していません。ご質問は%ORG_EMAIL%までご連絡ください。</p>"
+    }
+  }
+}

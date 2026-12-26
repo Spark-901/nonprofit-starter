@@ -1,0 +1,371 @@
+{
+  "metadata": {
+    "title": "%ORG_NAME% | %ORG_TAGLINE%",
+    "description": "Support %ORG_NAME%. See our campaigns, how gifts are used, and how to get involved."
+  },
+  "seo": {
+    "campaigns": {
+      "title": "Campaigns",
+      "description": "Browse the campaigns %ORG_NAME% is raising money for and give to the one that matters most to you."
+    },
+    "whyGive": {
+      "title": "Why Give",
+      "description": "How giving to %ORG_NAME% works: choose a campaign, follow its progress, and give once or monthly."
+    },
+    "about": {
+      "title": "About",
+      "description": "Who %ORG_NAME% is, what we do, and the values that guide our work."
+    },
+    "volunteer": {
+      "title": "Volunteer",
+      "description": "Give your time and skills to %ORG_NAME%. Tell us how you would like to help."
+    },
+    "transparency": {
+      "title": "Transparency",
+      "description": "How %ORG_NAME% uses the money it receives, with updates on our work."
+    }
+  },
+  "common": {
+    "skipToContent": "Skip to main content"
+  },
+  "nav": {
+    "home": "Home",
+    "campaigns": "Campaigns",
+    "whyGive": "Why Give",
+    "about": "About",
+    "volunteer": "Volunteer",
+    "transparency": "Transparency",
+    "generalFund": "General Fund",
+    "donate": "Donate",
+    "homeAria": "%ORG_NAME% home",
+    "mainAria": "Main navigation",
+    "openMenuAria": "Open menu"
+  },
+  "home": {
+    "hero": {
+      "headline": "Your gift keeps our work going",
+      "description": "Choose a campaign, see exactly how far along it is, and give once or every month.",
+      "cta": "See campaigns",
+      "secondaryCta": "How giving works",
+      "trustTransparent": "Live funding totals",
+      "trustSecure": "Secure checkout",
+      "trustCancel": "Cancel monthly gifts anytime"
+    },
+    "statsAria": "Our work in numbers",
+    "impact": {
+      "title": "Where your gift goes",
+      "description": "Each campaign has a goal and a running total, so you can see what your gift moves forward.",
+      "cta": "View all campaigns"
+    },
+    "howItWorks": {
+      "title": "How giving works",
+      "step1": {
+        "title": "Pick a campaign",
+        "description": "Read what each campaign pays for and who it helps."
+      },
+      "step2": {
+        "title": "Choose an amount",
+        "description": "Give once or set up a monthly gift. Payment is handled by Stripe."
+      },
+      "step3": {
+        "title": "Follow the progress",
+        "description": "Campaign totals update as gifts come in, and we share news as the work moves ahead."
+      }
+    },
+    "stories": {
+      "title": "Share your story",
+      "subtitle": "Has our work made a difference for you or someone you know? We would like to hear about it.",
+      "cta": "Email us your story",
+      "emailSubject": "My story"
+    },
+    "cta": {
+      "title": "Ready to help?",
+      "subtitle": "A gift of any size moves a campaign closer to its goal.",
+      "button": "Give now",
+      "note": "You can change or cancel a monthly gift at any time."
+    }
+  },
+  "campaigns": {
+    "badge": "Campaigns",
+    "title": "Choose a campaign to support",
+    "description": "Every campaign shows its goal and how much has been raised so far.",
+    "liveTotals": "${raised} raised from {donors} supporters so far",
+    "filterAria": "Filter campaigns",
+    "filterAll": "All",
+    "filterActive": "Active",
+    "filterFunded": "Fully funded",
+    "noResults": "No campaigns match this filter.",
+    "almostThere": "Almost there",
+    "raised": "Raised",
+    "backersCount": "{count} supporters",
+    "urgency": "${amount} to go",
+    "viewDetails": "View details",
+    "fundThis": "Give"
+  },
+  "projectDetail": {
+    "notFound": "Campaign not found",
+    "breadcrumbHome": "Home",
+    "breadcrumbCampaigns": "Campaigns",
+    "backToAll": "Back to all campaigns",
+    "coverLabel": "{name}: {tagline}",
+    "fullyFundedBadge": "Fully funded",
+    "toGo": "Only ${amount} to go",
+    "backers": "{count} supporters",
+    "adoptingOrganizationsTitle": "Partner organizations",
+    "whatItDoes": "What this campaign pays for",
+    "whoItHelps": "Who it helps",
+    "impactMetrics": "Impact",
+    "fundingTiers": "Giving levels",
+    "milestones": "Milestones",
+    "milestoneGoal": "Goal",
+    "milestoneStatus": {
+      "completed": "Completed",
+      "inProgress": "In progress",
+      "pending": "Upcoming"
+    },
+    "raisedOf": "raised of ${goal} goal",
+    "percentFunded": "{percent}% funded",
+    "backersLine": "{backers} supporters · {monthly} monthly",
+    "totalsNote": "Totals refresh from our payment processor about every minute.",
+    "fullyFunded": "This campaign is fully funded.",
+    "fullyFundedThanks": "Thank you to all {count} supporters.",
+    "securePayment": "Secure payment through Stripe",
+    "viewCode": "View the source code",
+    "projectActivity": "Project activity",
+    "viewOnGithub": "View on GitHub",
+    "latestCommits": "Latest changes",
+    "resolvedIssues": "Resolved issues",
+    "noCommits": "No recent changes to show.",
+    "noIssues": "No recently resolved issues to show."
+  },
+  "generalFund": {
+    "badge": "Most flexible",
+    "catalogBlurb": "Not sure which campaign to choose? A gift to the General Fund goes wherever it is needed most.",
+    "cta": "Give to the General Fund"
+  },
+  "funding": {
+    "giveTo": "Give to {project}",
+    "tiersHelp": "Choose a level to set your gift to {project}, or enter any amount in the form.",
+    "tierSelect": "Select",
+    "tierSelected": "Selected",
+    "alreadyFunded": "{count} people have already given",
+    "selectAmount": "Select an amount",
+    "customAmount": "Other amount",
+    "minimumAmount": "Please enter an amount at or above the minimum.",
+    "frequency": "How often",
+    "oneTime": "One time",
+    "monthly": "Monthly",
+    "monthlyBadge": "Ongoing",
+    "monthlySupporter": "{count} people give to this every month",
+    "monthlyCancelAnytime": "Cancel anytime",
+    "yourContribution": "Your gift",
+    "perMonth": "/month",
+    "allGoesDirect": "Your gift is designated for {project}.",
+    "submitButton": "Give",
+    "processing": "Opening secure checkout…",
+    "checkoutFailed": "We could not start checkout. Please try again.",
+    "secureNotice": "Card details are entered on Stripe, not on this site.",
+    "stripeNotice": "You will get an email receipt from Stripe."
+  },
+  "tax": {
+    "deductible": {
+      "short": "%ORG_NAME% is %TAX_BASIS%. Gifts are tax-deductible to the extent allowed by law.",
+      "full": "%ORG_LEGAL_NAME% is %TAX_BASIS% (tax ID %TAX_ID%). Gifts are tax-deductible to the extent allowed by law. Keep your emailed receipt for your records."
+    },
+    "fiscallySponsored": {
+      "short": "Gifts are received by %TAX_SPONSOR%, our fiscal sponsor, and are tax-deductible to the extent allowed by law.",
+      "full": "%ORG_NAME% is a fiscally sponsored project of %TAX_SPONSOR% (tax ID %TAX_SPONSOR_ID%). Gifts are received by %TAX_SPONSOR% on our behalf and are tax-deductible to the extent allowed by law. Keep your emailed receipt for your records."
+    },
+    "notDeductible": {
+      "short": "%ORG_NAME% is %TAX_BASIS%. Contributions are not tax-deductible.",
+      "full": "%ORG_LEGAL_NAME% is %TAX_BASIS%, not a tax-exempt charity. Contributions are not tax-deductible as charitable donations."
+    },
+    "unset": {
+      "short": "Online giving is not open yet.",
+      "full": "Online giving is not open yet. Please check back soon, or write to %ORG_EMAIL%."
+    }
+  },
+  "whyGive": {
+    "title": "Why give to %ORG_NAME%",
+    "subtitle": "You choose where your gift goes, and you can see what it adds up to.",
+    "reasons": {
+      "title": "How giving works here",
+      "designated": {
+        "title": "You choose the campaign",
+        "description": "Every gift is recorded against the campaign you pick, or the General Fund if you prefer."
+      },
+      "visible": {
+        "title": "Progress is public",
+        "description": "Campaign totals come straight from our payment processor and are shown on every campaign page."
+      },
+      "monthly": {
+        "title": "Monthly gifts are easy to manage",
+        "description": "Start, change or cancel a monthly gift yourself, without having to contact us."
+      }
+    },
+    "taxTitle": "Tax status",
+    "cta": {
+      "title": "Find a campaign",
+      "body": "See what we are raising money for right now.",
+      "button": "See campaigns"
+    }
+  },
+  "about": {
+    "title": "About %ORG_NAME%",
+    "values": {
+      "title": "What guides us",
+      "community": "Community first",
+      "communityDesc": "We start from what the people we serve tell us they need.",
+      "transparency": "Open books",
+      "transparencyDesc": "We show what we raise and report on how it is used.",
+      "stewardship": "Careful stewardship",
+      "stewardshipDesc": "We treat every gift as a responsibility to the person who gave it."
+    },
+    "cta": {
+      "title": "Get involved",
+      "body": "Give to a campaign or offer your time. Both make a difference.",
+      "give": "Give",
+      "volunteer": "Volunteer"
+    }
+  },
+  "transparency": {
+    "badge": "Transparency",
+    "title": "How we use what we receive",
+    "subtitle": "%ORG_NAME% reports openly on the money it raises and the work that money pays for.",
+    "howFundsUsed": "How funds are used",
+    "fundsDescription": "This is how each dollar we receive is allocated.",
+    "allocationPending": "We have not published an allocation breakdown yet. Write to us if you would like details.",
+    "openSourceTitle": "Our work is open",
+    "openSourceNote": "We publish the code behind our work so anyone can inspect it, reuse it, or help improve it.",
+    "viewGithub": "View on GitHub",
+    "updatesTitle": "Updates",
+    "updatesSubtitle": "News on our campaigns and our work, newest first.",
+    "legalTitle": "Legal and tax status",
+    "questionsTitle": "Questions?",
+    "questionsBody": "If something here is unclear, ask us. We will answer.",
+    "give": "Give",
+    "contact": "Contact us"
+  },
+  "thankYou": {
+    "metaTitle": "Thank you",
+    "metaDescription": "Confirmation of your gift.",
+    "title": "Thank you",
+    "titleVerified": "Thank you for your gift",
+    "titleNamed": "Thank you, {name}",
+    "subtitle": "Thank you for supporting <project></project>.",
+    "subtitleVerified": "Your gift of {amount} to <project></project> has been received.",
+    "summaryTitle": "Your gift",
+    "summaryName": "Name",
+    "summaryAmount": "Amount",
+    "summaryProject": "Campaign",
+    "summaryFrequency": "Frequency",
+    "summaryDate": "Date",
+    "summaryEmail": "Email",
+    "frequencyMonthly": "Monthly",
+    "frequencyOneTime": "One time",
+    "impact": "Your gift matters",
+    "impactRecurring": "Your monthly gift gives us support we can plan around.",
+    "impactOneTime": "Your gift moves this campaign closer to its goal.",
+    "receipt": "If your payment went through, Stripe will email you a receipt.",
+    "receiptTo": "A receipt has been sent to {email}",
+    "manageMonthly": "Manage my monthly gift",
+    "share": "Back to the campaign",
+    "explore": "See other campaigns",
+    "questions": "Questions about your gift?",
+    "contact": "Contact us"
+  },
+  "volunteer": {
+    "hero": {
+      "headline": "Volunteer with %ORG_NAME%",
+      "description": "Your time and skills are as valuable to us as a gift. Tell us how you would like to help."
+    },
+    "benefits": {
+      "heading": "Why volunteer",
+      "subheading": "What you can expect when you give your time.",
+      "impact": {
+        "title": "Make a direct difference",
+        "body": "See the results of your work in the community you are helping."
+      },
+      "skills": {
+        "title": "Use and grow your skills",
+        "body": "Put what you know to good use, and learn something new along the way."
+      },
+      "community": {
+        "title": "Meet good people",
+        "body": "Work alongside others who care about the same things you do."
+      }
+    },
+    "formSection": {
+      "heading": "Tell us about yourself",
+      "subheading": "Fill in the form and someone from our team will get back to you.",
+      "emailInstead": "To volunteer, send us an email and tell us a little about yourself.",
+      "emailSubject": "I would like to volunteer",
+      "privacyNote": "We only use what you send us to reply to you about volunteering."
+    },
+    "form": {
+      "title": "Volunteer sign-up",
+      "description": "All we need is a way to reach you and an idea of how you would like to help.",
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "skillsLabel": "How would you like to help?",
+      "skillsHelp": "Choose everything that applies.",
+      "skills": {
+        "engineering": "Technology",
+        "design": "Design and media",
+        "product": "Planning and admin",
+        "writing": "Writing",
+        "outreach": "Outreach and events",
+        "mentoring": "Mentoring and tutoring",
+        "other": "Something else"
+      },
+      "availabilityLabel": "Time you can give each week",
+      "availabilityPlaceholder": "Choose one",
+      "availability": {
+        "lt_2_hrs": "Less than 2 hours",
+        "2_to_5_hrs": "2 to 5 hours",
+        "5_to_10_hrs": "5 to 10 hours",
+        "10_plus_hrs": "More than 10 hours"
+      },
+      "profileLabel": "Link (optional)",
+      "profilePlaceholder": "https://",
+      "profileHelp": "A profile, portfolio or website, if you have one.",
+      "messageLabel": "Anything else? (optional)",
+      "messagePlaceholder": "Tell us what interests you",
+      "submit": "Send",
+      "submitting": "Sending…",
+      "success": "Thank you. We received your message.",
+      "error": "Something went wrong. Please try again.",
+      "thanksTitle": "Thank you for offering to help",
+      "thanksBody": "We will be in touch by email."
+    }
+  },
+  "footer": {
+    "navigation": "Explore",
+    "legal": "Legal",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "cookiePolicy": "Cookie Policy",
+    "contact": "Contact",
+    "copyright": "© {year} %ORG_LEGAL_NAME%. All rights reserved."
+  },
+  "legal": {
+    "lastUpdatedLabel": "Last updated: {date}",
+    "privacy": {
+      "title": "Privacy Policy",
+      "lastUpdated": "Not yet published",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME% has not published its privacy policy yet. For questions about how your information is handled, write to %ORG_EMAIL%.</p>"
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "lastUpdated": "Not yet published",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME% has not published its terms of use yet. For questions, write to %ORG_EMAIL%.</p>"
+    },
+    "cookiePolicy": {
+      "title": "Cookie Policy",
+      "lastUpdated": "Not yet published",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME% has not published its cookie policy yet. For questions, write to %ORG_EMAIL%.</p>"
+    }
+  }
+}

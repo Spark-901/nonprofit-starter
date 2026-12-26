@@ -1,0 +1,75 @@
+name: CI
+
+# Add every job below to the branch protection rule for `main`.
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  type-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run type-check
+
+  validate-i18n-parity:
+    name: "validate: every locale has matching translation keys"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run --workspace=web validate:i18n
+
+  validate-no-fake-content:
+    name: "validate: no hardcoded testimonials or stock placeholder photos"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run --workspace=web validate:content
+
+  validate-config:
+    name: "validate: tax wording comes only from site.config.ts"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run --workspace=web validate:config
+
+  build-and-validate-brand:
+    name: "build + validate: brand logo colors actually render"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # No secrets are needed to build: without STRIPE_SECRET_KEY the site
+      # builds with funding totals at zero and checkout switched off.
+      - run: npm run --workspace=web build
+      - run: npm run --workspace=web validate:brand

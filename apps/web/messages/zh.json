@@ -1,0 +1,371 @@
+{
+  "metadata": {
+    "title": "%ORG_NAME% | %ORG_TAGLINE%",
+    "description": "支持%ORG_NAME%。了解我们的募捐项目、捐款用途以及参与方式。"
+  },
+  "seo": {
+    "campaigns": {
+      "title": "募捐项目",
+      "description": "浏览%ORG_NAME%正在筹款的项目,为您最关心的一个捐款。"
+    },
+    "whyGive": {
+      "title": "为何捐赠",
+      "description": "向%ORG_NAME%捐款的方式:选择项目,关注进展,单次或按月捐款。"
+    },
+    "about": {
+      "title": "关于我们",
+      "description": "%ORG_NAME%是谁、做什么,以及指引我们工作的价值观。"
+    },
+    "volunteer": {
+      "title": "志愿服务",
+      "description": "为%ORG_NAME%贡献您的时间和技能。告诉我们您希望如何帮忙。"
+    },
+    "transparency": {
+      "title": "公开透明",
+      "description": "%ORG_NAME%如何使用收到的资金,以及我们工作的最新动态。"
+    }
+  },
+  "common": {
+    "skipToContent": "跳到主要内容"
+  },
+  "nav": {
+    "home": "首页",
+    "campaigns": "募捐项目",
+    "whyGive": "为何捐赠",
+    "about": "关于我们",
+    "volunteer": "志愿服务",
+    "transparency": "公开透明",
+    "generalFund": "通用基金",
+    "donate": "捐款",
+    "homeAria": "%ORG_NAME%首页",
+    "mainAria": "主导航",
+    "openMenuAria": "打开菜单"
+  },
+  "home": {
+    "hero": {
+      "headline": "您的捐款让我们的工作得以继续",
+      "description": "选择一个项目,清楚看到它的进展,单次或按月捐款。",
+      "cta": "查看项目",
+      "secondaryCta": "捐款方式",
+      "trustTransparent": "实时筹款总额",
+      "trustSecure": "安全支付",
+      "trustCancel": "按月捐款可随时取消"
+    },
+    "statsAria": "用数字看我们的工作",
+    "impact": {
+      "title": "您的捐款去向",
+      "description": "每个项目都有目标金额和实时总额,让您看到捐款推动了什么。",
+      "cta": "查看全部项目"
+    },
+    "howItWorks": {
+      "title": "捐款方式",
+      "step1": {
+        "title": "选择项目",
+        "description": "了解每个项目的资金用途和受益对象。"
+      },
+      "step2": {
+        "title": "选择金额",
+        "description": "单次捐款或设置按月捐款。支付由Stripe处理。"
+      },
+      "step3": {
+        "title": "关注进展",
+        "description": "项目总额会随捐款到账而更新,我们也会随工作进展发布消息。"
+      }
+    },
+    "stories": {
+      "title": "分享您的故事",
+      "subtitle": "我们的工作是否对您或您认识的人有所帮助?我们很想听听。",
+      "cta": "通过邮件告诉我们",
+      "emailSubject": "我的故事"
+    },
+    "cta": {
+      "title": "愿意帮忙吗?",
+      "subtitle": "无论金额大小,每一笔捐款都让项目离目标更近。",
+      "button": "立即捐款",
+      "note": "您可以随时更改或取消按月捐款。"
+    }
+  },
+  "campaigns": {
+    "badge": "募捐项目",
+    "title": "选择要支持的项目",
+    "description": "每个项目都显示目标金额和目前已筹得的金额。",
+    "liveTotals": "目前已有{donors}位支持者捐款${raised}",
+    "filterAria": "筛选项目",
+    "filterAll": "全部",
+    "filterActive": "进行中",
+    "filterFunded": "已达成目标",
+    "noResults": "没有符合此筛选条件的项目。",
+    "almostThere": "即将达成",
+    "raised": "已筹",
+    "backersCount": "{count}位支持者",
+    "urgency": "还差${amount}",
+    "viewDetails": "查看详情",
+    "fundThis": "捐款"
+  },
+  "projectDetail": {
+    "notFound": "未找到该项目",
+    "breadcrumbHome": "首页",
+    "breadcrumbCampaigns": "募捐项目",
+    "backToAll": "返回全部项目",
+    "coverLabel": "{name}:{tagline}",
+    "fullyFundedBadge": "已达成目标",
+    "toGo": "仅差${amount}",
+    "backers": "{count}位支持者",
+    "adoptingOrganizationsTitle": "合作机构",
+    "whatItDoes": "本项目的资金用途",
+    "whoItHelps": "受益对象",
+    "impactMetrics": "成效",
+    "fundingTiers": "捐款档位",
+    "milestones": "里程碑",
+    "milestoneGoal": "目标",
+    "milestoneStatus": {
+      "completed": "已完成",
+      "inProgress": "进行中",
+      "pending": "待开始"
+    },
+    "raisedOf": "已筹金额,目标${goal}",
+    "percentFunded": "已完成{percent}%",
+    "backersLine": "{backers}位支持者 · {monthly}位按月捐款",
+    "totalsNote": "总额大约每分钟根据支付服务商的数据更新一次。",
+    "fullyFunded": "本项目已达成目标。",
+    "fullyFundedThanks": "感谢全部{count}位支持者。",
+    "securePayment": "通过Stripe安全支付",
+    "viewCode": "查看源代码",
+    "projectActivity": "项目动态",
+    "viewOnGithub": "在GitHub上查看",
+    "latestCommits": "最近更改",
+    "resolvedIssues": "已解决的问题",
+    "noCommits": "暂无可显示的最近更改。",
+    "noIssues": "暂无可显示的最近已解决问题。"
+  },
+  "generalFund": {
+    "badge": "最灵活",
+    "catalogBlurb": "不确定选哪个项目?捐给通用基金,资金将用于最需要的地方。",
+    "cta": "向通用基金捐款"
+  },
+  "funding": {
+    "giveTo": "为{project}捐款",
+    "tiersHelp": "选择一个档位来设定给{project}的捐款金额,也可以在表单中输入任意金额。",
+    "tierSelect": "选择",
+    "tierSelected": "已选择",
+    "alreadyFunded": "已有{count}人捐款",
+    "selectAmount": "选择金额",
+    "customAmount": "其他金额",
+    "minimumAmount": "请输入不低于最低限额的金额。",
+    "frequency": "捐款频率",
+    "oneTime": "单次",
+    "monthly": "按月",
+    "monthlyBadge": "持续支持",
+    "monthlySupporter": "有{count}人每月为此捐款",
+    "monthlyCancelAnytime": "可随时取消",
+    "yourContribution": "您的捐款",
+    "perMonth": "/月",
+    "allGoesDirect": "您的捐款将指定用于{project}。",
+    "submitButton": "捐款",
+    "processing": "正在打开安全支付页面…",
+    "checkoutFailed": "无法开始支付,请重试。",
+    "secureNotice": "银行卡信息在Stripe上填写,不在本网站填写。",
+    "stripeNotice": "您将收到Stripe发送的电子邮件收据。"
+  },
+  "tax": {
+    "deductible": {
+      "short": "%ORG_NAME%是%TAX_BASIS%。捐款可在法律允许的范围内抵税。",
+      "full": "%ORG_LEGAL_NAME%是%TAX_BASIS%(税号 %TAX_ID%)。捐款可在法律允许的范围内抵税。请保留通过电子邮件收到的收据。"
+    },
+    "fiscallySponsored": {
+      "short": "捐款由我们的财务托管机构%TAX_SPONSOR%接收,可在法律允许的范围内抵税。",
+      "full": "%ORG_NAME%是由%TAX_SPONSOR%(税号 %TAX_SPONSOR_ID%)提供财务托管的项目。捐款由%TAX_SPONSOR%代我们接收,可在法律允许的范围内抵税。请保留通过电子邮件收到的收据。"
+    },
+    "notDeductible": {
+      "short": "%ORG_NAME%是%TAX_BASIS%。捐助款项不可抵税。",
+      "full": "%ORG_LEGAL_NAME%是%TAX_BASIS%,不是免税慈善机构。捐助款项不能作为慈善捐赠抵税。"
+    },
+    "unset": {
+      "short": "在线捐款尚未开放。",
+      "full": "在线捐款尚未开放。请稍后再来,或致信%ORG_EMAIL%。"
+    }
+  },
+  "whyGive": {
+    "title": "为何向%ORG_NAME%捐款",
+    "subtitle": "捐款去向由您选择,成果您也看得到。",
+    "reasons": {
+      "title": "这里的捐款方式",
+      "designated": {
+        "title": "由您选择项目",
+        "description": "每笔捐款都记入您选择的项目,也可以选择通用基金。"
+      },
+      "visible": {
+        "title": "进展公开",
+        "description": "项目总额直接来自我们的支付服务商,并显示在每个项目页面上。"
+      },
+      "monthly": {
+        "title": "按月捐款便于管理",
+        "description": "您可以自行开始、更改或取消按月捐款,无需联系我们。"
+      }
+    },
+    "taxTitle": "税务状况",
+    "cta": {
+      "title": "寻找项目",
+      "body": "看看我们目前正在为哪些事项筹款。",
+      "button": "查看项目"
+    }
+  },
+  "about": {
+    "title": "关于%ORG_NAME%",
+    "values": {
+      "title": "我们的准则",
+      "community": "社区优先",
+      "communityDesc": "我们从服务对象告诉我们的需要出发。",
+      "transparency": "账目公开",
+      "transparencyDesc": "我们公布筹得的款项,并报告其用途。",
+      "stewardship": "审慎管理",
+      "stewardshipDesc": "我们把每一笔捐款都视为对捐款人的责任。"
+    },
+    "cta": {
+      "title": "参与进来",
+      "body": "为项目捐款,或贡献您的时间。两者都很重要。",
+      "give": "捐款",
+      "volunteer": "做志愿者"
+    }
+  },
+  "transparency": {
+    "badge": "公开透明",
+    "title": "我们如何使用收到的资金",
+    "subtitle": "%ORG_NAME%公开报告所筹得的资金以及这些资金所支持的工作。",
+    "howFundsUsed": "资金用途",
+    "fundsDescription": "我们收到的每一元钱按以下方式分配。",
+    "allocationPending": "我们尚未公布资金分配明细。如需了解详情,请来信。",
+    "openSourceTitle": "我们的工作是公开的",
+    "openSourceNote": "我们公开工作背后的代码,任何人都可以查看、复用或帮助改进。",
+    "viewGithub": "在GitHub上查看",
+    "updatesTitle": "最新动态",
+    "updatesSubtitle": "关于项目和工作的消息,按时间从新到旧排列。",
+    "legalTitle": "法律与税务状况",
+    "questionsTitle": "有疑问?",
+    "questionsBody": "如果这里有不清楚的地方,请问我们。我们会答复。",
+    "give": "捐款",
+    "contact": "联系我们"
+  },
+  "thankYou": {
+    "metaTitle": "谢谢您",
+    "metaDescription": "您的捐款确认。",
+    "title": "谢谢您",
+    "titleVerified": "感谢您的捐款",
+    "titleNamed": "谢谢您,{name}",
+    "subtitle": "感谢您支持<project></project>。",
+    "subtitleVerified": "我们已收到您给<project></project>的{amount}捐款。",
+    "summaryTitle": "您的捐款",
+    "summaryName": "姓名",
+    "summaryAmount": "金额",
+    "summaryProject": "项目",
+    "summaryFrequency": "频率",
+    "summaryDate": "日期",
+    "summaryEmail": "电子邮箱",
+    "frequencyMonthly": "按月",
+    "frequencyOneTime": "单次",
+    "impact": "您的捐款很重要",
+    "impactRecurring": "您的按月捐款让我们有了可以规划的支持。",
+    "impactOneTime": "您的捐款让这个项目离目标更近。",
+    "receipt": "如果付款成功,Stripe会通过电子邮件向您发送收据。",
+    "receiptTo": "收据已发送至{email}",
+    "manageMonthly": "管理我的按月捐款",
+    "share": "返回项目",
+    "explore": "查看其他项目",
+    "questions": "对您的捐款有疑问?",
+    "contact": "联系我们"
+  },
+  "volunteer": {
+    "hero": {
+      "headline": "在%ORG_NAME%做志愿者",
+      "description": "您的时间和技能对我们来说与捐款同样宝贵。告诉我们您希望如何帮忙。"
+    },
+    "benefits": {
+      "heading": "为什么做志愿者",
+      "subheading": "付出时间,您可以期待什么。",
+      "impact": {
+        "title": "带来直接的改变",
+        "body": "在您帮助的社区中亲眼看到自己工作的成果。"
+      },
+      "skills": {
+        "title": "发挥并提升技能",
+        "body": "把您所擅长的派上用场,同时学到新东西。"
+      },
+      "community": {
+        "title": "结识志同道合的人",
+        "body": "与关心同样事情的人一起工作。"
+      }
+    },
+    "formSection": {
+      "heading": "介绍一下您自己",
+      "subheading": "填写表格,我们的团队成员会与您联系。",
+      "emailInstead": "如想做志愿者,请给我们发邮件并简单介绍一下自己。",
+      "emailSubject": "我想做志愿者",
+      "privacyNote": "您提交的信息仅用于就志愿服务事宜回复您。"
+    },
+    "form": {
+      "title": "志愿者报名",
+      "description": "我们只需要您的联系方式,以及您希望如何帮忙。",
+      "nameLabel": "姓名",
+      "namePlaceholder": "您的姓名",
+      "emailLabel": "电子邮箱",
+      "emailPlaceholder": "you@example.com",
+      "skillsLabel": "您希望如何帮忙?",
+      "skillsHelp": "请选择所有适用项。",
+      "skills": {
+        "engineering": "技术",
+        "design": "设计与媒体",
+        "product": "策划与行政",
+        "writing": "写作",
+        "outreach": "宣传与活动",
+        "mentoring": "辅导与教学",
+        "other": "其他"
+      },
+      "availabilityLabel": "每周可投入的时间",
+      "availabilityPlaceholder": "请选择一项",
+      "availability": {
+        "lt_2_hrs": "少于2小时",
+        "2_to_5_hrs": "2至5小时",
+        "5_to_10_hrs": "5至10小时",
+        "10_plus_hrs": "10小时以上"
+      },
+      "profileLabel": "链接(选填)",
+      "profilePlaceholder": "https://",
+      "profileHelp": "个人主页、作品集或网站(如有)。",
+      "messageLabel": "还有其他想说的吗?(选填)",
+      "messagePlaceholder": "告诉我们您感兴趣的方面",
+      "submit": "提交",
+      "submitting": "正在提交…",
+      "success": "谢谢您。我们已收到您的信息。",
+      "error": "出了点问题,请重试。",
+      "thanksTitle": "感谢您愿意提供帮助",
+      "thanksBody": "我们会通过电子邮件与您联系。"
+    }
+  },
+  "footer": {
+    "navigation": "浏览",
+    "legal": "法律信息",
+    "terms": "使用条款",
+    "privacy": "隐私政策",
+    "cookiePolicy": "Cookie政策",
+    "contact": "联系方式",
+    "copyright": "© {year} %ORG_LEGAL_NAME%。保留所有权利。"
+  },
+  "legal": {
+    "lastUpdatedLabel": "最后更新:{date}",
+    "privacy": {
+      "title": "隐私政策",
+      "lastUpdated": "尚未发布",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME%尚未发布隐私政策。如对您的信息如何处理有疑问,请致信%ORG_EMAIL%。</p>"
+    },
+    "terms": {
+      "title": "使用条款",
+      "lastUpdated": "尚未发布",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME%尚未发布使用条款。如有疑问,请致信%ORG_EMAIL%。</p>"
+    },
+    "cookiePolicy": {
+      "title": "Cookie政策",
+      "lastUpdated": "尚未发布",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME%尚未发布Cookie政策。如有疑问,请致信%ORG_EMAIL%。</p>"
+    }
+  }
+}

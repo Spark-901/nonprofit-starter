@@ -1,0 +1,371 @@
+{
+  "metadata": {
+    "title": "%ORG_NAME% | %ORG_TAGLINE%",
+    "description": "Apoya a %ORG_NAME%. Conoce nuestras campañas, cómo se usan las donaciones y cómo participar."
+  },
+  "seo": {
+    "campaigns": {
+      "title": "Campañas",
+      "description": "Conoce las campañas para las que %ORG_NAME% recauda fondos y dona a la que más te importe."
+    },
+    "whyGive": {
+      "title": "Por qué donar",
+      "description": "Cómo funciona donar a %ORG_NAME%: elige una campaña, sigue su avance y dona una vez o cada mes."
+    },
+    "about": {
+      "title": "Quiénes somos",
+      "description": "Quién es %ORG_NAME%, qué hacemos y los valores que guían nuestro trabajo."
+    },
+    "volunteer": {
+      "title": "Voluntariado",
+      "description": "Aporta tu tiempo y tus habilidades a %ORG_NAME%. Cuéntanos cómo te gustaría ayudar."
+    },
+    "transparency": {
+      "title": "Transparencia",
+      "description": "Cómo usa %ORG_NAME% el dinero que recibe, con novedades sobre nuestro trabajo."
+    }
+  },
+  "common": {
+    "skipToContent": "Saltar al contenido principal"
+  },
+  "nav": {
+    "home": "Inicio",
+    "campaigns": "Campañas",
+    "whyGive": "Por qué donar",
+    "about": "Quiénes somos",
+    "volunteer": "Voluntariado",
+    "transparency": "Transparencia",
+    "generalFund": "Fondo General",
+    "donate": "Donar",
+    "homeAria": "Inicio de %ORG_NAME%",
+    "mainAria": "Navegación principal",
+    "openMenuAria": "Abrir menú"
+  },
+  "home": {
+    "hero": {
+      "headline": "Tu donación mantiene nuestro trabajo en marcha",
+      "description": "Elige una campaña, mira exactamente cuánto ha avanzado y dona una vez o cada mes.",
+      "cta": "Ver campañas",
+      "secondaryCta": "Cómo funciona donar",
+      "trustTransparent": "Totales de recaudación en vivo",
+      "trustSecure": "Pago seguro",
+      "trustCancel": "Cancela tu donación mensual cuando quieras"
+    },
+    "statsAria": "Nuestro trabajo en cifras",
+    "impact": {
+      "title": "A dónde va tu donación",
+      "description": "Cada campaña tiene una meta y un total actualizado, para que veas qué impulsa tu donación.",
+      "cta": "Ver todas las campañas"
+    },
+    "howItWorks": {
+      "title": "Cómo funciona donar",
+      "step1": {
+        "title": "Elige una campaña",
+        "description": "Lee qué financia cada campaña y a quién ayuda."
+      },
+      "step2": {
+        "title": "Elige un monto",
+        "description": "Dona una vez o programa una donación mensual. El pago lo procesa Stripe."
+      },
+      "step3": {
+        "title": "Sigue el avance",
+        "description": "Los totales de cada campaña se actualizan a medida que llegan donaciones, y compartimos novedades según avanza el trabajo."
+      }
+    },
+    "stories": {
+      "title": "Comparte tu historia",
+      "subtitle": "¿Nuestro trabajo ha marcado una diferencia para ti o para alguien que conoces? Nos gustaría saberlo.",
+      "cta": "Envíanos tu historia por correo",
+      "emailSubject": "Mi historia"
+    },
+    "cta": {
+      "title": "¿Quieres ayudar?",
+      "subtitle": "Una donación de cualquier monto acerca una campaña a su meta.",
+      "button": "Donar ahora",
+      "note": "Puedes cambiar o cancelar una donación mensual en cualquier momento."
+    }
+  },
+  "campaigns": {
+    "badge": "Campañas",
+    "title": "Elige una campaña para apoyar",
+    "description": "Cada campaña muestra su meta y cuánto se ha recaudado hasta ahora.",
+    "liveTotals": "${raised} recaudados de {donors} donantes hasta ahora",
+    "filterAria": "Filtrar campañas",
+    "filterAll": "Todas",
+    "filterActive": "Activas",
+    "filterFunded": "Meta alcanzada",
+    "noResults": "Ninguna campaña coincide con este filtro.",
+    "almostThere": "Casi lo logramos",
+    "raised": "Recaudado",
+    "backersCount": "{count} donantes",
+    "urgency": "Faltan ${amount}",
+    "viewDetails": "Ver detalles",
+    "fundThis": "Donar"
+  },
+  "projectDetail": {
+    "notFound": "Campaña no encontrada",
+    "breadcrumbHome": "Inicio",
+    "breadcrumbCampaigns": "Campañas",
+    "backToAll": "Volver a todas las campañas",
+    "coverLabel": "{name}: {tagline}",
+    "fullyFundedBadge": "Meta alcanzada",
+    "toGo": "Solo faltan ${amount}",
+    "backers": "{count} donantes",
+    "adoptingOrganizationsTitle": "Organizaciones aliadas",
+    "whatItDoes": "Qué financia esta campaña",
+    "whoItHelps": "A quién ayuda",
+    "impactMetrics": "Impacto",
+    "fundingTiers": "Niveles de donación",
+    "milestones": "Hitos",
+    "milestoneGoal": "Meta",
+    "milestoneStatus": {
+      "completed": "Completado",
+      "inProgress": "En curso",
+      "pending": "Próximo"
+    },
+    "raisedOf": "recaudados de una meta de ${goal}",
+    "percentFunded": "{percent}% recaudado",
+    "backersLine": "{backers} donantes · {monthly} mensuales",
+    "totalsNote": "Los totales se actualizan desde nuestro procesador de pagos aproximadamente cada minuto.",
+    "fullyFunded": "Esta campaña alcanzó su meta.",
+    "fullyFundedThanks": "Gracias a las {count} personas que donaron.",
+    "securePayment": "Pago seguro a través de Stripe",
+    "viewCode": "Ver el código fuente",
+    "projectActivity": "Actividad del proyecto",
+    "viewOnGithub": "Ver en GitHub",
+    "latestCommits": "Cambios recientes",
+    "resolvedIssues": "Incidencias resueltas",
+    "noCommits": "No hay cambios recientes que mostrar.",
+    "noIssues": "No hay incidencias resueltas recientes que mostrar."
+  },
+  "generalFund": {
+    "badge": "El más flexible",
+    "catalogBlurb": "¿No sabes qué campaña elegir? Una donación al Fondo General va a donde más se necesite.",
+    "cta": "Donar al Fondo General"
+  },
+  "funding": {
+    "giveTo": "Donar a {project}",
+    "tiersHelp": "Elige un nivel para fijar tu donación a {project}, o escribe cualquier monto en el formulario.",
+    "tierSelect": "Elegir",
+    "tierSelected": "Elegido",
+    "alreadyFunded": "{count} personas ya han donado",
+    "selectAmount": "Elige un monto",
+    "customAmount": "Otro monto",
+    "minimumAmount": "Escribe un monto igual o superior al mínimo.",
+    "frequency": "Frecuencia",
+    "oneTime": "Una vez",
+    "monthly": "Mensual",
+    "monthlyBadge": "Continua",
+    "monthlySupporter": "{count} personas donan a esto cada mes",
+    "monthlyCancelAnytime": "Cancela cuando quieras",
+    "yourContribution": "Tu donación",
+    "perMonth": "/mes",
+    "allGoesDirect": "Tu donación se destina a {project}.",
+    "submitButton": "Donar",
+    "processing": "Abriendo el pago seguro…",
+    "checkoutFailed": "No pudimos iniciar el pago. Inténtalo de nuevo.",
+    "secureNotice": "Los datos de la tarjeta se escriben en Stripe, no en este sitio.",
+    "stripeNotice": "Recibirás un recibo de Stripe por correo electrónico."
+  },
+  "tax": {
+    "deductible": {
+      "short": "%ORG_NAME% es %TAX_BASIS%. Las donaciones son deducibles de impuestos en la medida que permita la ley.",
+      "full": "%ORG_LEGAL_NAME% es %TAX_BASIS% (identificación fiscal %TAX_ID%). Las donaciones son deducibles de impuestos en la medida que permita la ley. Conserva el recibo que te llegue por correo electrónico."
+    },
+    "fiscallySponsored": {
+      "short": "Las donaciones las recibe %TAX_SPONSOR%, nuestro patrocinador fiscal, y son deducibles de impuestos en la medida que permita la ley.",
+      "full": "%ORG_NAME% es un proyecto con patrocinio fiscal de %TAX_SPONSOR% (identificación fiscal %TAX_SPONSOR_ID%). %TAX_SPONSOR% recibe las donaciones en nuestro nombre y estas son deducibles de impuestos en la medida que permita la ley. Conserva el recibo que te llegue por correo electrónico."
+    },
+    "notDeductible": {
+      "short": "%ORG_NAME% es %TAX_BASIS%. Las contribuciones no son deducibles de impuestos.",
+      "full": "%ORG_LEGAL_NAME% es %TAX_BASIS%, no una organización benéfica exenta de impuestos. Las contribuciones no son deducibles de impuestos como donaciones benéficas."
+    },
+    "unset": {
+      "short": "Las donaciones en línea aún no están disponibles.",
+      "full": "Las donaciones en línea aún no están disponibles. Vuelve pronto o escribe a %ORG_EMAIL%."
+    }
+  },
+  "whyGive": {
+    "title": "Por qué donar a %ORG_NAME%",
+    "subtitle": "Tú eliges a dónde va tu donación y puedes ver cuánto se ha logrado.",
+    "reasons": {
+      "title": "Cómo funciona donar aquí",
+      "designated": {
+        "title": "Tú eliges la campaña",
+        "description": "Cada donación se registra en la campaña que elijas, o en el Fondo General si lo prefieres."
+      },
+      "visible": {
+        "title": "El avance es público",
+        "description": "Los totales de cada campaña vienen directamente de nuestro procesador de pagos y se muestran en la página de cada campaña."
+      },
+      "monthly": {
+        "title": "Las donaciones mensuales son fáciles de gestionar",
+        "description": "Inicia, cambia o cancela una donación mensual por tu cuenta, sin tener que contactarnos."
+      }
+    },
+    "taxTitle": "Situación fiscal",
+    "cta": {
+      "title": "Encuentra una campaña",
+      "body": "Mira para qué estamos recaudando fondos ahora mismo.",
+      "button": "Ver campañas"
+    }
+  },
+  "about": {
+    "title": "Sobre %ORG_NAME%",
+    "values": {
+      "title": "Lo que nos guía",
+      "community": "La comunidad primero",
+      "communityDesc": "Partimos de lo que las personas a las que servimos nos dicen que necesitan.",
+      "transparency": "Cuentas abiertas",
+      "transparencyDesc": "Mostramos lo que recaudamos e informamos cómo se usa.",
+      "stewardship": "Administración cuidadosa",
+      "stewardshipDesc": "Tratamos cada donación como una responsabilidad ante quien la hizo."
+    },
+    "cta": {
+      "title": "Participa",
+      "body": "Dona a una campaña u ofrece tu tiempo. Ambas cosas marcan la diferencia.",
+      "give": "Donar",
+      "volunteer": "Ser voluntario"
+    }
+  },
+  "transparency": {
+    "badge": "Transparencia",
+    "title": "Cómo usamos lo que recibimos",
+    "subtitle": "%ORG_NAME% informa abiertamente sobre el dinero que recauda y el trabajo que ese dinero financia.",
+    "howFundsUsed": "Cómo se usan los fondos",
+    "fundsDescription": "Así se distribuye cada dólar que recibimos.",
+    "allocationPending": "Aún no hemos publicado un desglose de la distribución. Escríbenos si quieres más detalles.",
+    "openSourceTitle": "Nuestro trabajo es abierto",
+    "openSourceNote": "Publicamos el código detrás de nuestro trabajo para que cualquiera pueda revisarlo, reutilizarlo o ayudar a mejorarlo.",
+    "viewGithub": "Ver en GitHub",
+    "updatesTitle": "Novedades",
+    "updatesSubtitle": "Noticias sobre nuestras campañas y nuestro trabajo, de la más reciente a la más antigua.",
+    "legalTitle": "Situación legal y fiscal",
+    "questionsTitle": "¿Tienes preguntas?",
+    "questionsBody": "Si algo aquí no queda claro, pregúntanos. Te responderemos.",
+    "give": "Donar",
+    "contact": "Contáctanos"
+  },
+  "thankYou": {
+    "metaTitle": "Gracias",
+    "metaDescription": "Confirmación de tu donación.",
+    "title": "Gracias",
+    "titleVerified": "Gracias por tu donación",
+    "titleNamed": "Gracias, {name}",
+    "subtitle": "Gracias por apoyar <project></project>.",
+    "subtitleVerified": "Recibimos tu donación de {amount} para <project></project>.",
+    "summaryTitle": "Tu donación",
+    "summaryName": "Nombre",
+    "summaryAmount": "Monto",
+    "summaryProject": "Campaña",
+    "summaryFrequency": "Frecuencia",
+    "summaryDate": "Fecha",
+    "summaryEmail": "Correo electrónico",
+    "frequencyMonthly": "Mensual",
+    "frequencyOneTime": "Una vez",
+    "impact": "Tu donación importa",
+    "impactRecurring": "Tu donación mensual nos da un apoyo con el que podemos planificar.",
+    "impactOneTime": "Tu donación acerca esta campaña a su meta.",
+    "receipt": "Si tu pago se completó, Stripe te enviará un recibo por correo electrónico.",
+    "receiptTo": "Se envió un recibo a {email}",
+    "manageMonthly": "Gestionar mi donación mensual",
+    "share": "Volver a la campaña",
+    "explore": "Ver otras campañas",
+    "questions": "¿Preguntas sobre tu donación?",
+    "contact": "Contáctanos"
+  },
+  "volunteer": {
+    "hero": {
+      "headline": "Sé voluntario en %ORG_NAME%",
+      "description": "Tu tiempo y tus habilidades valen tanto para nosotros como una donación. Cuéntanos cómo te gustaría ayudar."
+    },
+    "benefits": {
+      "heading": "Por qué ser voluntario",
+      "subheading": "Lo que puedes esperar al dedicar tu tiempo.",
+      "impact": {
+        "title": "Marca una diferencia directa",
+        "body": "Mira los resultados de tu trabajo en la comunidad a la que ayudas."
+      },
+      "skills": {
+        "title": "Usa y desarrolla tus habilidades",
+        "body": "Pon en práctica lo que sabes y aprende algo nuevo en el camino."
+      },
+      "community": {
+        "title": "Conoce buena gente",
+        "body": "Trabaja junto a personas a quienes les importa lo mismo que a ti."
+      }
+    },
+    "formSection": {
+      "heading": "Cuéntanos sobre ti",
+      "subheading": "Completa el formulario y alguien de nuestro equipo te responderá.",
+      "emailInstead": "Para ser voluntario, envíanos un correo y cuéntanos un poco sobre ti.",
+      "emailSubject": "Quiero ser voluntario",
+      "privacyNote": "Solo usamos lo que nos envías para responderte sobre el voluntariado."
+    },
+    "form": {
+      "title": "Inscripción de voluntariado",
+      "description": "Solo necesitamos una forma de contactarte y una idea de cómo te gustaría ayudar.",
+      "nameLabel": "Nombre",
+      "namePlaceholder": "Tu nombre",
+      "emailLabel": "Correo electrónico",
+      "emailPlaceholder": "tu@ejemplo.com",
+      "skillsLabel": "¿Cómo te gustaría ayudar?",
+      "skillsHelp": "Elige todo lo que corresponda.",
+      "skills": {
+        "engineering": "Tecnología",
+        "design": "Diseño y medios",
+        "product": "Planificación y administración",
+        "writing": "Redacción",
+        "outreach": "Difusión y eventos",
+        "mentoring": "Mentoría y tutoría",
+        "other": "Otra cosa"
+      },
+      "availabilityLabel": "Tiempo que puedes dedicar cada semana",
+      "availabilityPlaceholder": "Elige una opción",
+      "availability": {
+        "lt_2_hrs": "Menos de 2 horas",
+        "2_to_5_hrs": "De 2 a 5 horas",
+        "5_to_10_hrs": "De 5 a 10 horas",
+        "10_plus_hrs": "Más de 10 horas"
+      },
+      "profileLabel": "Enlace (opcional)",
+      "profilePlaceholder": "https://",
+      "profileHelp": "Un perfil, portafolio o sitio web, si tienes uno.",
+      "messageLabel": "¿Algo más? (opcional)",
+      "messagePlaceholder": "Cuéntanos qué te interesa",
+      "submit": "Enviar",
+      "submitting": "Enviando…",
+      "success": "Gracias. Recibimos tu mensaje.",
+      "error": "Algo salió mal. Inténtalo de nuevo.",
+      "thanksTitle": "Gracias por ofrecer tu ayuda",
+      "thanksBody": "Nos pondremos en contacto contigo por correo electrónico."
+    }
+  },
+  "footer": {
+    "navigation": "Explorar",
+    "legal": "Legal",
+    "terms": "Términos de uso",
+    "privacy": "Política de privacidad",
+    "cookiePolicy": "Política de cookies",
+    "contact": "Contacto",
+    "copyright": "© {year} %ORG_LEGAL_NAME%. Todos los derechos reservados."
+  },
+  "legal": {
+    "lastUpdatedLabel": "Última actualización: {date}",
+    "privacy": {
+      "title": "Política de privacidad",
+      "lastUpdated": "Aún no publicada",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME% aún no ha publicado su política de privacidad. Si tienes preguntas sobre cómo se trata tu información, escribe a %ORG_EMAIL%.</p>"
+    },
+    "terms": {
+      "title": "Términos de uso",
+      "lastUpdated": "Aún no publicados",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME% aún no ha publicado sus términos de uso. Si tienes preguntas, escribe a %ORG_EMAIL%.</p>"
+    },
+    "cookiePolicy": {
+      "title": "Política de cookies",
+      "lastUpdated": "Aún no publicada",
+      "content": "<p data-starter-placeholder=\"true\">%ORG_NAME% aún no ha publicado su política de cookies. Si tienes preguntas, escribe a %ORG_EMAIL%.</p>"
+    }
+  }
+}
