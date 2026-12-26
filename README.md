@@ -11,10 +11,7 @@ A donation and volunteer website your organization can make its own by editing
 - Light and dark themes in your colors, with a generated logo, favicon and share image
 - Guardrails that stop common mistakes before they go live (see [Guardrails](#guardrails))
 
-> **License: TODO.** No license has been chosen for this project yet. Until a
-> `LICENSE` file is added, no permission to use, copy, modify or distribute
-> this code is granted. Whoever publishes this repository must pick a license
-> and add the file first.
+> **License: Apache-2.0.** Free to use, copy, modify and distribute. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## 10-minute setup
 
@@ -132,7 +129,7 @@ not set, the volunteer page shows an email link instead of a form.
 
 These steps use [Vercel](https://vercel.com). Any host that runs Next.js works.
 
-1. **Choose a license and add a `LICENSE` file** if you will publish the code.
+1. Keep the `LICENSE` and `NOTICE` files if you publish your copy of the code (Apache-2.0 requires it).
 2. Push this repository to your own GitHub account.
 3. In Vercel, import the repository and set **Root Directory** to `apps/web`.
 4. Add environment variables (Production):
